@@ -1,0 +1,18 @@
+{
+  "name": "smr-detail-lens-staging",
+  "version": "2.0.0-staging",
+  "private": true,
+  "description": "Shine My Ride 757 Detail Lens v2 (staging): instant price from Square",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "snapshot": "node scripts/make-snapshot.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}

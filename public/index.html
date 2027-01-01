@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a0a0c">
+<title>Detail Lens · Get your exact price in 60 seconds · Shine My Ride 757</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="staging" role="note">Staging preview · not the live site · photos stay on your phone</div>
+<header class="top">
+  <div class="brand"><span class="mark">◆</span><div><strong>Shine My Ride 757</strong><small>Detail Lens</small></div></div>
+  <a class="call" href="tel:+17576899821" aria-label="Call Shine My Ride 757">(757) 689-9821</a>
+</header>
+
+<main id="app">
+  <section class="hero">
+    <h1>Get your exact price in 60 seconds</h1>
+    <p class="sub">Pick your vehicle, answer a few quick questions, and see your price straight from our booking system.</p>
+    <div class="heroActions">
+      <button class="btn gold" id="startBtn" type="button">Browse service prices</button>
+      <button class="btn ghost" id="cameraBtn" type="button">Use camera (optional)</button>
+    </div>
+    <div id="cameraBox" class="cameraBox" hidden>
+      <video id="cam" playsinline muted autoplay></video>
+      <p class="note">Live preview only. Nothing is recorded or uploaded. <button class="link" id="camStop" type="button">Turn camera off</button></p>
+    </div>
+    <p id="camErr" class="note" hidden></p>
+  </section>
+
+  <section class="card" id="stepVehicle" hidden>
+    <div class="step">Step 1 · Your vehicle</div>
+    <h2>What are we detailing?</h2>
+    <div class="seg" role="group" aria-label="Vehicle type">
+      <button type="button" data-vehicle="car" class="segBtn on">Car / SUV / Truck</button>
+      <button type="button" data-vehicle="moto" class="segBtn">Motorcycle</button>
+    </div>
+    <div class="choices" id="sizeChoices" role="radiogroup" aria-label="Vehicle size"></div>
+  </section>
+
+  <section class="card" id="stepCondition" hidden>
+    <div class="step">Step 2 · Condition</div>
+    <h2>How does it look inside and out?</h2>
+    <div class="q"><span>Pet hair?</span><div class="opts" data-q="petHair"><button type="button" data-v="none">None</button><button type="button" data-v="light">Some</button><button type="button" data-v="heavy">A lot</button></div></div>
+    <div class="q"><span>Stains or spills?</span><div class="opts" data-q="stains"><button type="button" data-v="none">None</button><button type="button" data-v="some">Some</button><button type="button" data-v="heavy">Heavy</button></div></div>
+    <div class="q"><span>Odors?</span><div class="opts" data-q="odor"><button type="button" data-v="no">No</button><button type="button" data-v="yes">Yes</button></div></div>
+    <div class="q"><span>Sand inside?</span><div class="opts" data-q="sand"><button type="button" data-v="no">No</button><button type="button" data-v="yes">Yes</button></div></div>
+    <div class="q"><span>Last detailed?</span><div class="opts" data-q="lastDetail"><button type="button" data-v="recent">Within 3 months</button><button type="button" data-v="months">3–12 months</button><button type="button" data-v="year">Over a year</button><button type="button" data-v="never">Never / not sure</button></div></div>
+    <div class="q"><span>What do you want done?</span><div class="opts" data-q="scope"><button type="button" data-v="full">Inside &amp; out</button><button type="button" data-v="interior">Interior only</button><button type="button" data-v="exterior">Exterior only</button></div></div>
+    <button class="btn gold wide" id="seePrice" type="button">See my price</button>
+  </section>
+
+  <section class="card" id="stepPrice" hidden>
+    <div class="step">Step 3 · Your price</div>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Service categories"></nav>
+    <div id="tabNote" class="note"></div>
+    <div id="reco" class="reco" hidden></div>
+    <div id="packages" class="packages"></div>
+    <div id="detail" class="detail" hidden></div>
+  </section>
+
+  <section class="card travel">
+    <h3>We come to you</h3>
+    <p>Mobile detailing across our free service zone. Outside the free zone, travel is $4 per mile, with a $50 minimum travel charge.</p>
+    <p>We bring our own water and power if needed.</p>
+    <p class="note">Questions? Call or text Jay at <a href="tel:+17576899821">(757) 689-9821</a>.</p>
+  </section>
+</main>
+<footer>Shine My Ride 757 · Mobile detailing · <a href="https://www.smrdetailing.com" rel="noopener">smrdetailing.com</a></footer>
+<script src="/app.js" defer></script>
+</body>
+</html>

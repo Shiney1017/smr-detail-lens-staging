@@ -1,0 +1,7 @@
+node_modules/
+data/events.jsonl
+data/runtime-cache.json
+research/
+.env
+*.secret
+.admin-password
